@@ -1,0 +1,220 @@
+:root {
+    --main-color: #2E2E2E;
+}
+
+body {
+    background-image: url(../gambar/school-students-digital-art-style-education-day\ 1.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Kotak Login */
+.login-box {
+    width: 50%;
+    height: 80%;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(2px);  
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+    color: #000;
+}
+
+/* Login Bagian Judul */
+.login-box-title{
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.login-box-title img {
+    width: 40px;
+    height: 40px;
+}
+
+.login-box-title p {
+    font-size: 26px;
+    color: var(--main-color);
+}
+
+/* Login Bagian Input */
+
+.login-box-input {
+    font-family:  "Poppins", sans-serif;
+    width: 50%;
+    margin-left: 25%;
+}
+
+.login-box-input p {
+    margin-bottom: 2%;
+    color: var(--main-color);
+}
+
+.input-email{
+    display: flex;
+    border: 1px solid var(--main-color);
+    padding: 2%;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+
+.input-email input{
+    background-color: transparent;
+    border-color: transparent;
+    width: 100%;
+}
+
+/* Login Bagian Lupa Password */
+.login-lupa-password {
+    margin-left: 25%;
+    display: flex;
+    width: 50%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.checkbox-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: "Poppins", sans-serif;
+    font-size: 10px;
+    color: var(--main-color);
+    cursor: pointer;
+    user-select: none;
+    position: relative;
+}
+
+.checkbox-wrap input[type="checkbox"] {
+    display: none;
+}
+
+.custom-checkbox {
+    width: 15px;
+    height: 15px;
+    border: 2px solid black;
+    border-radius: 5px;
+    background-color: transparent;
+    display: inline-block;
+    position: relative;
+}
+
+/* Centang jika dicentang */
+.checkbox-wrap input:checked + .custom-checkbox::after {
+    content: '';
+    position: absolute;
+    left: 5px;
+    top: 1px;
+    width: 4px;
+    height: 9px;
+    border: solid black;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.login-lupa-password a {
+    text-decoration: none;
+    color: var(--main-color);
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+}
+
+.login-lupa-password a:hover {
+    color: olive;
+}
+
+a {
+    text-decoration: none;
+}
+ /* Tombol Masuk */
+.masuk-button {
+    display: flex;
+    width: 48%;
+    margin-left: 25%;
+    border-radius: 10px;
+    font-family: "Poppins", sans-serif;
+    align-items: center;
+    justify-content: center;
+    padding: 2%;
+    background-color: var(--main-color);
+    color: snow;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+
+a:hover .masuk-button {
+    background-color: snow;
+    color: var(--main-color);
+    box-shadow: 0 0 5px 0 var(--main-color);
+}
+
+.continue {
+    font-size: 12px;
+    font-family: "Poppins", sans-serif;
+    margin-left: 42.5%;
+}
+
+.login-icon {
+    margin-left: 25%;
+    width: 48%;
+    padding: 2%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40%;
+    border-radius: 5px;
+    background-color: snow;
+    width: 100%;
+    height: 10%;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+
+a:hover .icon  {
+    box-shadow: 0 0 5px 2px var(--main-color);
+    border-radius: 5px;
+    padding: 50%;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+
+.daftar {
+    font-family: "Poppins", sans-serif;
+    color: var(--main-color);
+    margin-left: 40%;
+    font-size: 12px;
+    margin-top: 7%;
+}
+
+.daftar a {
+    text-decoration: none;
+    color: var(--main-color);
+}
+
+.daftar a:hover {
+    color: cornflowerblue;
+}
